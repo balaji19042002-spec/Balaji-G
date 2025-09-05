@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balaji G | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1>Balaji G</h1>
+      <p>B.Sc CS (AI&DS) | Web Development Enthusiast</p>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>
+        I am Balaji G, currently pursuing B.Sc Computer Science (AI & Data Science) 
+        at Sri Vasavi College, affiliated with Bharathiyar University (2024-2027).  
+        I am passionate about learning HTML, CSS, and JavaScript, focusing on building 
+        clean and modern web pages.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="container">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Basic Web Development</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <div class="container">
+      <h2>What I Provide</h2>
+      <p>
+        I create basic web development pages with a clean, modern design. 
+        My focus is on simplicity, clarity, and professionalism.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <p><strong>Email:</strong> balaji19042002@gmail.com</p>
+      <p><strong>Phone:</strong> 9344574651</p>
+      <p><strong>Location:</strong> Erode</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2024 Balaji G | Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
